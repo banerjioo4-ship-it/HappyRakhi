@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+​<html>
+<head>
+<title>Happy Rakshabandhan!</title>
+<style>
+body {
+font-family: 'Arial', sans-serif;
+margin: 20px;
+text-align: center;
+background-color: #f8f0e3; /* Light beige background /
+}
+h1 {
+color: #d65a31; / Warm orange heading /
+}
+.rakhi-image {
+width: 150px;
+height: auto;
+margin: 20px auto;
+display: block;
+}
+.profile-photo {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+object-fit: cover;
+margin: 20px auto;
+display: block;
+border: 5px solid #e4a14b; / Golden border /
+}
+.donate-button {
+margin-top: 30px;
+}
+.qr-code {
+width: 100px;
+height: auto;
+margin: 10px auto;
+display: block;
+cursor: pointer; / Indicate it's clickable */
+}
+.hidden {
+display: none;
+}
+.donate-text {
+color: #555;
+font-size: 0.9em;
+margin-top: 5px;
+}
+</style>
+</head>
+<body>
+​<h1>Happy Rakshabandhan!</h1>
+​<img src="rakhi.png" alt="Rakhi" class="rakhi-image">
+<img src="profile.jpg" alt="Your Photo" class="profile-photo">
+​<div class="donate-button">
+<p>Click below to donate:</p>
+<img src="qr_code.png" alt="QR Code for Donation" class="qr-code" onclick="toggleQRCode()">
+<p class="donate-text hidden">Scan the QR code to send a gift!</p>
+</div>
+​<script>
+function toggleQRCode() {
+const qrCodeText = document.querySelector('.donate-text');
+qrCodeText.classList.toggle('hidden');
+}
+</script>
+​</body>
+</html>
